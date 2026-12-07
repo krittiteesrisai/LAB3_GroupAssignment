@@ -54,5 +54,10 @@ class FizzBuzzTest {
         assertEquals(100, result.size());
         assertEquals("1", result.get(0));
         assertEquals("Buzz", result.get(99));
+
+        assertEquals("Fizz", result.get(2));
+        assertEquals("Buzz", result.get(4));
+        assertEquals("FizzBuzz", result.get(14));
+        assertEquals("Fizz", result.get(98));
     }
 }
