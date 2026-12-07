@@ -10,15 +10,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-/**
- * Test ชุดเต็มของ FizzBuzz (รอบ 2)
- *
- * เมธอดที่ Dev ต้องสร้างใน FizzBuzz.java:
- *   public static String convert(int n)
- *   public static List<String> generate()   // คืนผลของเลข 1-100 รวม 100 ตัว
- *
- * @Tag บอกกลุ่มของ test / @DisplayName บอกผลที่คาดหวัง
- */
+
 @DisplayName("FizzBuzz")
 class FizzBuzzTest {
 
